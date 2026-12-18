@@ -29,20 +29,11 @@ photos in `/public/images/agencies/[slug]/`.
 Open `data/paths.js` and change the `workableUrl` for the program that
 changed. Every page pulling from that program updates instantly.
 
-## Set up the Q&A chat assistant
-The chat widget calls `/api/chat`, which uses the Anthropic API. In your
-Vercel project settings, add an environment variable:
-- `ANTHROPIC_API_KEY` = your Anthropic API key
-
-Without this, the chat bubble will show an error when used, but the rest of
-the site works fine.
-
 ## Deploy to Vercel
 1. Push this project to a GitHub repo.
 2. In Vercel, import the repo (your account: fredericatfarmers-2688s-projects).
-3. Add the `ANTHROPIC_API_KEY` environment variable.
-4. Deploy.
-5. In your Vercel project, add `farmerstx.com` as a custom domain, then
+3. Deploy.
+4. In your Vercel project, add `farmerstx.com` as a custom domain, then
    follow Vercel's instructions to update the A/CNAME records at GoDaddy
    (this replaces the current A record pointing to GoDaddy's Website Builder).
 

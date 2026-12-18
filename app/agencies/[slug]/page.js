@@ -2,7 +2,6 @@ import { notFound } from "next/navigation";
 import Image from "next/image";
 import Nav from "../../../components/Nav";
 import Footer from "../../../components/Footer";
-import QAWidget from "../../../components/QAWidget";
 import { agencies } from "../../../data/agencies";
 
 export function generateStaticParams() {
@@ -83,7 +82,6 @@ export default function AgencyPage({ params }) {
       </section>
 
       <Footer />
-      <QAWidget />
     </>
   );
 }

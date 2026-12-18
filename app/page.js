@@ -7,7 +7,6 @@ import TeamSection from "../components/TeamSection";
 import VoiceSection from "../components/VoiceSection";
 import FinalCTA from "../components/FinalCTA";
 import Footer from "../components/Footer";
-import QAWidget from "../components/QAWidget";
 
 export default function Home() {
   return (
@@ -21,7 +20,6 @@ export default function Home() {
       <VoiceSection />
       <FinalCTA />
       <Footer />
-      <QAWidget />
     </>
   );
 }
