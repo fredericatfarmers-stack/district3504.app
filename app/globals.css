@@ -439,3 +439,23 @@
     .career-path-card { padding: 24px 20px; }
     .career-faq { margin-top: 64px; }
   }
+
+/* Agency ownership inquiry */
+.ownership-section { padding: 64px 0 96px; }
+.inquiry-form, .inquiry-notice { max-width: 760px; }
+.inquiry-form fieldset { border: 0; padding: 0; min-width: 0; }
+.inquiry-form legend { color: var(--ink-soft); margin-bottom: 22px; }
+.inquiry-fields { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 20px; }
+.inquiry-fields label { display: grid; align-content: start; gap: 6px; font-weight: 600; color: var(--blue-dark); }
+.inquiry-fields small { font-weight: 400; color: var(--ink-soft); }
+.inquiry-fields input, .inquiry-fields textarea { width: 100%; background: white; border: 1px solid #7b8394; border-radius: 8px; min-height: 48px; padding: 12px; font: inherit; color: var(--black); }
+.inquiry-fields textarea { resize: vertical; }
+.inquiry-fields input:focus-visible, .inquiry-fields textarea:focus-visible, .inquiry-form button:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+.inquiry-wide { grid-column: 1 / -1; }
+.inquiry-privacy { color: var(--ink-soft); margin: 22px 0; }
+.inquiry-form button { border: 0; font-family: inherit; cursor: pointer; }
+.inquiry-form button:disabled { opacity: .55; cursor: not-allowed; }
+.inquiry-notice { border-left: 3px solid var(--magenta); background: var(--blue-bright); padding: 20px; margin: 0 0 20px; }
+.inquiry-notice[role="alert"] { margin-top: 20px; }
+.inquiry-notice h2 { color: var(--blue-dark); font-family: var(--serif); margin-bottom: 8px; }
+@media(max-width: 640px) { .inquiry-fields { grid-template-columns: 1fr; } .ownership-section { padding: 40px 0 64px; } }

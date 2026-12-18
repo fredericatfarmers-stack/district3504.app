@@ -166,6 +166,7 @@ export default function CareersPage() {
                 >
                   View All Current District 3504 Openings
                 </a>
+                <p style={{ marginTop: 20 }}><a href="/ownership-inquiry" className="path-cta">Request Agency Ownership Information →</a></p>
               </div>
             </div>
           </div>

@@ -13,6 +13,7 @@ export default function FinalCTA() {
           <a href="/careers" className="btn-primary">
             Explore All Career Paths
           </a>
+          <a href="/ownership-inquiry" className="btn-ghost">Request Agency Ownership Information</a>
         </Reveal>
       </div>
     </section>
