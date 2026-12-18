@@ -77,8 +77,9 @@ export async function POST(request) {
   try {
     await sendOwnershipInquiry(config, inquiry);
     return response({ ok: true }, 200);
-  } catch {
-    console.error("Ownership inquiry email delivery failed.");
+  } catch (error) {
+    const safeCodes = ["EAUTH", "ECONNECTION", "ETIMEDOUT", "ESOCKET", "EENVELOPE", "EMESSAGE", "EDNS", "ETLS", "EPROTOCOL"];
+    console.error("Ownership inquiry email delivery failed.", { code: safeCodes.includes(error?.code) ? error.code : "UNKNOWN", responseCode: Number.isInteger(error?.responseCode) ? error.responseCode : null });
     return response({ error: mailUnavailable }, 502);
   }
 }
